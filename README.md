@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm David 👋
+**Senior Software Engineer | AI Architect**
+Based in Kirkland, WA 🌲
 
-<!--
-**DavidWei252/davidwei252** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🚀 **10+ Years** of experience in Distributed Systems & Python Backend.
+- 🤖 Currently focusing on **LLM Reliability, RAG Architectures, and Agentic Workflows**.
+- 🛠️ Building deterministic AI systems that bridge the gap between "Stochastic Parrots" and Production-ready software.
 
-Here are some ideas to get you started:
+### 🔭 Current Research & Projects
+- **Legal-AI-Agent-Scaffold**: A multi-agent framework for structured legal document analysis.
+- **LLM-Eval-Toolkit**: Custom Python scripts for benchmarking model hallucination rates.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Tech Stack
+Python (Async), Pydantic, Claude/GPT API, FAISS, LangChain, Azure/AWS.
